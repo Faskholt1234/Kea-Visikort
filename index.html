@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Frederik Askholt — visikort</title>
+    <style>
+      :root {
+        --accent: #0ea5e9;
+      }
+      body {
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, Inter, Arial,
+          sans-serif;
+        margin: 0;
+        line-height: 1.6;
+        color: #111;
+        background: #fff;
+      }
+      .wrap {
+        max-width: 900px;
+        margin: 40px auto;
+        padding: 24px;
+      }
+      header h1 {
+        margin: 0 0 8px;
+        font-size: clamp(28px, 4vw, 40px);
+      }
+      header p {
+        margin: 0 0 24px;
+        color: #555;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+      @media (min-width: 900px) {
+        .grid {
+          grid-template-columns: 500px 1fr;
+          align-items: start;
+        }
+      }
+      figure {
+        margin: 0;
+      }
+      img {
+        display: block;
+        width: 500px;
+        max-width: 100%;
+        height: auto;
+        border-radius: 16px;
+      }
+      h2 {
+        margin-top: 16px;
+        font-size: 1.25rem;
+      }
+      ul {
+        padding-left: 1.2rem;
+      }
+      a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      .card {
+        background: #f8fafc;
+        border: 1px solid #e5e7eb;
+        border-radius: 16px;
+        padding: 16px;
+      }
+      footer {
+        margin-top: 32px;
+        color: #444;
+        font-size: 0.95rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <h1>Frederik Askholt</h1>
+        <p>Multimediadesign student @ KEA, Copenhagen</p>
+      </header>
+
+      <main class="grid">
+        <figure>
+          <!-- Image 1: Portrait (500px wide) -->
+          <img src="portrait.jpg" alt="portrait" width="500" />
+        </figure>
+
+        <section class="card">
+          <h2>om mig</h2>
+          <p>
+            Jeg er 20 år gammel, og jeg har boede 15 år af mit liv i Abu Dhabi,
+            og nu bor jeg i København
+          </p>
+
+          <h2>hobby</h2>
+          <p>
+            Jeg elsker at rejse, opleve nye steder og møde nye mennesker. Jeg
+            nyder også altid at spise og lave god mad.
+          </p>
+
+          <h2>Find mig</h2>
+          <ul>
+            <li>
+              <a
+                href="https://www.instagram.com/yourhandle"
+                target="_blank"
+                rel="noopener"
+                >Fred_askholt</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.linkedin.com/in/yourname"
+                target="_blank"
+                rel="noopener"
+                >LinkedIn</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://github.com/yourhandle"
+                target="_blank"
+                rel="noopener"
+                >Faskholt1234</a
+              >
+            </li>
+          </ul>
+
+          <h2>Contact</h2>
+          <p>
+            📧 <a href="mailto:you@example.com">Faskholt@gmail.com</a><br />
+            📱 <a href="tel:+4512345678">+45 53 60 75 14</a>
+          </p>
+        </section>
+      </main>
+
+      <section style="margin-top: 24px">
+        <figure>
+          <!-- Image 2: Tells something about you (500px wide) -->
+          <img
+            src="about-me.jpg"
+            alt="Describe what this image shows and how it represents you"
+            width="500"
+          />
+        </figure>
+      </section>
+
+      <footer>
+        <p>
+          © <span id="year"></span> Frederik Askholt — Multimediadesign @ KEA
+        </p>
+      </footer>
+    </div>
+
+    <script>
+      // Just to keep the year current
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
